@@ -38,7 +38,7 @@ Uses Unity's default Input Manager axes (`ProjectSettings/InputManager.asset`).
 1. Install **Unity Hub** and the **Unity 2022.3.13f1** editor. Other 2022.3 LTS versions will probably work but are untested.
 2. Clone the repository:
    ```bash
-   git clone https://github.com/NasserAlkhaliwi/Github-Folders.git
+   git clone https://github.com/NasserAlkhaliwi/unity-3d-platformer.git
    ```
 3. In Unity Hub, choose **Add > Add project from disk** and select the cloned folder.
 4. Open `Assets/Scenes/SampleScene.unity` and press **Play**.
